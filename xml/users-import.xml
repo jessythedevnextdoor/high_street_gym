@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE users [
+    <!ELEMENT users (user+)>
+    <!ELEMENT user (user_email, user_password, user_role, user_phone, user_firstname, user_lastname, user_address)>
+    <!ELEMENT user_email (#PCDATA)>
+    <!ELEMENT user_password (#PCDATA)>
+    <!ELEMENT user_role (#PCDATA)>
+    <!ELEMENT user_phone (#PCDATA)>
+    <!ELEMENT user_firstname (#PCDATA)>
+    <!ELEMENT user_lastname (#PCDATA)>
+    <!ELEMENT user_address (#PCDATA)>
+]>
+<users>
+    <user>
+        <user_email>vicky@example.com</user_email>
+        <user_password>abc123</user_password>
+        <user_role>member</user_role>
+        <user_phone>0408099999</user_phone>
+        <user_firstname>Vicky</user_firstname>
+        <user_lastname>Rose</user_lastname>
+        <user_address>10 Something Street</user_address>
+
+    </user>
+    <user>
+        <user_email>penelope@example.com</user_email>
+        <user_password>abc123</user_password>
+        <user_role>member</user_role>
+        <user_phone>0408181232</user_phone>
+        <user_firstname>Penelope</user_firstname>
+        <user_lastname>Parker</user_lastname>
+        <user_address>11 Something Street</user_address>
+    </user>
+</users>

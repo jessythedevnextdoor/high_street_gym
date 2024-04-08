@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE classes [
+    <!ELEMENT classes (class+)>
+    <!ELEMENT class (class_date, class_time, class_location_id, class_activity_id, class_trainer_user_id, class_level)>
+    <!ELEMENT class_date (#PCDATA)>  
+    <!ELEMENT class_time (#PCDATA)> 
+    <!ELEMENT class_location_id (#PCDATA)>   
+    <!ELEMENT class_activity_id (#PCDATA)>
+    <!ELEMENT class_trainer_user_id (#PCDATA)>
+    <!ELEMENT class_level (#PCDATA)>
+]>
+<classes>
+    <class>
+        <class_date>2024-06-15</class_date>
+        <class_time>08:00</class_time>
+        <class_location_id>1</class_location_id>
+        <class_activity_id>2</class_activity_id>
+        <class_trainer_user_id>5</class_trainer_user_id>
+        <class_level>Beginner</class_level>
+    </class>
+    <class>
+        <class_date>2024-06-15</class_date>
+        <class_time>10:00</class_time>
+        <class_location_id>1</class_location_id>
+        <class_activity_id>2</class_activity_id>
+        <class_trainer_user_id>5</class_trainer_user_id>
+        <class_level>Intermediate</class_level>
+    </class>
+</classes>
