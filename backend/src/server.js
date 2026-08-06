@@ -14,7 +14,7 @@ const app = express()
 // TODO: Import and configure CORS
 app.use(cors({
     origin: ['http://localhost:5173', 'http://localhost:8080'],
-    allowedHeaders: ['Content-Type', 'Authorisation', 'X-AUTH-KEY']
+    allowedHeaders: ['Content-Type', 'Authorization', 'X-AUTH-KEY']
 }))
 
 // Enable JSON request parsing middleware. Must be done before endpoints are defined
